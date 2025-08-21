@@ -1,0 +1,5 @@
+Factura para: Luis
+Maiz x3 - $1500.0
+Pollo x4 - $40002.0
+Maiz x5 - $2500.0
+Total: $44002.0

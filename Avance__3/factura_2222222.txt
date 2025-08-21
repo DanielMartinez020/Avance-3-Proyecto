@@ -1,0 +1,4 @@
+Factura para: María
+Pollo x2 - $20001.0
+Maiz x3 - $1500.0
+Total: $21501.0
